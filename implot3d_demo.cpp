@@ -1991,15 +1991,15 @@ void ShowAboutWindow(bool* p_open) {
 
     ImGui::Text("ImPlot3D %s (%d)", IMPLOT3D_VERSION, IMPLOT3D_VERSION_NUM);
 
-    ImGui::TextLinkOpenURL("Homepage", "https://github.com/brenocq/implot3d");
-    ImGui::SameLine();
-    ImGui::TextLinkOpenURL("Q&A", "https://github.com/brenocq/implot3d/discussions/categories/q-a");
-    ImGui::SameLine();
-    ImGui::TextLinkOpenURL("Releases", "https://github.com/brenocq/implot3d/releases");
-    ImGui::SameLine();
-    ImGui::TextLinkOpenURL("Sponsors", "https://github.com/sponsors/brenocq");
+    //ImGui::TextLinkOpenURL("Homepage", "https://github.com/brenocq/implot3d");
+    //ImGui::SameLine();
+    //ImGui::TextLinkOpenURL("Q&A", "https://github.com/brenocq/implot3d/discussions/categories/q-a");
+    //ImGui::SameLine();
+    //ImGui::TextLinkOpenURL("Releases", "https://github.com/brenocq/implot3d/releases");
+    //ImGui::SameLine();
+    //ImGui::TextLinkOpenURL("Sponsors", "https://github.com/sponsors/brenocq");
 
-    ImGui::Separator();
+    //ImGui::Separator();
     ImGui::Text("(c) 2024-2025 Breno Cunha Queiroz");
     ImGui::Text("Developed by Breno Cunha Queiroz and all ImPlot3D contributors.");
     ImGui::Text("ImPlot3D is licensed under the MIT License.");
@@ -2010,7 +2010,7 @@ void ShowAboutWindow(bool* p_open) {
     if (show_config_info) {
         bool copy_to_clipboard = ImGui::Button("Copy to clipboard");
         ImVec2 child_size = ImVec2(0, ImGui::GetTextLineHeightWithSpacing() * 18);
-        ImGui::BeginChild(ImGui::GetID("cfg_infos"), child_size, ImGuiChildFlags_FrameStyle);
+        ImGui::BeginChild(ImGui::GetID("cfg_infos"), child_size); // , ImGuiChildFlags_FrameStyle);
         if (copy_to_clipboard) {
             ImGui::LogToClipboard();
             ImGui::LogText("```cpp\n");
